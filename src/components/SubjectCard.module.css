@@ -1,0 +1,33 @@
+/* SubjectCard.module.css */
+
+.subjectCard {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.subjectCard.available {
+  background-color: #e0f7fa; /* Light blue for available */
+  border-color: #00bcd4;
+}
+
+.subjectCard.unavailable {
+  background-color: #ffebee; /* Light red for unavailable */
+  border-color: #f44336;
+  opacity: 0.7;
+}
+
+.subjectCard h3 {
+  margin-top: 0;
+  margin-bottom: 5px;
+  font-size: 1.2em;
+}
+
+.subjectCard p {
+  margin: 0;
+  font-size: 0.9em;
+  color: #555;
+}

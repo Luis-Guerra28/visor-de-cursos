@@ -1,0 +1,928 @@
+{
+  "sistemas": [
+    {
+      "SEMESTRE": "I",
+      "ASIGNATURAS": [
+        {
+          "CODIGO": "11015",
+          "ASIGNATURA": "MATEMATICA I",
+          "T": 4,
+          "P": 2,
+          "L": 0,
+          "HT/S": 6,
+          "UC": 5,
+          "REQUISITOS": ""
+        },
+        {
+          "CODIGO": "14012",
+          "ASIGNATURA": "DIBUJO I",
+          "T": 1,
+          "P": 3,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 2,
+          "REQUISITOS": ""
+        },
+        {
+          "CODIGO": "21012",
+          "ASIGNATURA": "INGLES I",
+          "T": 1,
+          "P": 0,
+          "L": 3,
+          "HT/S": 4,
+          "UC": 2,
+          "REQUISITOS": ""
+        },
+        {
+          "CODIGO": "13013",
+          "ASIGNATURA": "QUIMICA",
+          "T": 2,
+          "P": 3,
+          "L": 0,
+          "HT/S": 5,
+          "UC": 3,
+          "REQUISITOS": ""
+        },
+        {
+          "CODIGO": "22012",
+          "ASIGNATURA": "LENGUAJE Y COMUNICACIÓN I",
+          "T": 2,
+          "P": 1,
+          "L": 0,
+          "HT/S": 3,
+          "UC": 2,
+          "REQUISITOS": ""
+        },
+        {
+          "CODIGO": "11052",
+          "ASIGNATURA": "LOGICA",
+          "T": 2,
+          "P": 1,
+          "L": 0,
+          "HT/S": 3,
+          "UC": 2,
+          "REQUISITOS": ""
+        },
+        {
+          "CODIGO": "26211",
+          "ASIGNATURA": "EDUCACIÓN FÍSICA DE BASE",
+          "T": 0,
+          "P": 2,
+          "L": 0,
+          "HT/S": 2,
+          "UC": 1,
+          "REQUISITOS": ""
+        }
+      ],
+      "TOTAL_UC": 17
+    },
+    {
+      "SEMESTRE": "II",
+      "ASIGNATURAS": [
+        {
+          "CODIGO": "11025",
+          "ASIGNATURA": "MATEMATICA II",
+          "T": 4,
+          "P": 2,
+          "L": 0,
+          "HT/S": 6,
+          "UC": 5,
+          "REQUISITOS": "1105"
+        },
+        {
+          "CODIGO": "12014",
+          "ASIGNATURA": "FISICA I",
+          "T": 3,
+          "P": 3,
+          "L": 0,
+          "HT/S": 6,
+          "UC": 4,
+          "REQUISITOS": "11015"
+        },
+        {
+          "CODIGO": "12031",
+          "ASIGNATURA": "LABORATORIO DE FISICA I",
+          "T": 0,
+          "P": 0,
+          "L": 3,
+          "HT/S": 3,
+          "UC": 1,
+          "REQUISITOS": "P(12014)"
+        },
+        {
+          "CODIGO": "13021",
+          "ASIGNATURA": "LABORATORIO DE QUIMICA",
+          "T": 0,
+          "P": 0,
+          "L": 3,
+          "HT/S": 3,
+          "UC": 1,
+          "REQUISITOS": "13013"
+        },
+        {
+          "CODIGO": "51012",
+          "ASIGNATURA": "TECNOLOGIA DE MATERIALES",
+          "T": 2,
+          "P": 1,
+          "L": 0,
+          "HT/S": 3,
+          "UC": 2,
+          "REQUISITOS": "13013 P(12014)"
+        },
+        {
+          "CODIGO": "21022",
+          "ASIGNATURA": "INGLES II",
+          "T": 1,
+          "P": 0,
+          "L": 3,
+          "HT/S": 4,
+          "UC": 2,
+          "REQUISITOS": "21012"
+        },
+        {
+          "CODIGO": "14022",
+          "ASIGNATURA": "DIBUJO II",
+          "T": 1,
+          "P": 3,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 2,
+          "REQUISITOS": "14012"
+        },
+        {
+          "CODIGO": "22022",
+          "ASIGNATURA": "LENGUAJE Y COMUNICACIÓN II",
+          "T": 2,
+          "P": 0,
+          "L": 0,
+          "HT/S": 2,
+          "UC": 2,
+          "REQUISITOS": "22012"
+        },
+        {
+          "CODIGO": "0000",
+          "ASIGNATURA": "DEPORTES I",
+          "T": 0,
+          "P": 2,
+          "L": 0,
+          "HT/S": 2,
+          "UC": 1,
+          "REQUISITOS": "26211"
+        }
+      ],
+      "TOTAL_UC": 20
+    },
+    {
+      "SEMESTRE": "III",
+      "ASIGNATURAS": [
+        {
+          "CODIGO": "11034",
+          "ASIGNATURA": "MATEMÁTICA III",
+          "T": 3,
+          "P": 3,
+          "L": 0,
+          "HT/S": 6,
+          "UC": 4,
+          "REQUISITOS": "11025"
+        },
+        {
+          "CODIGO": "12024",
+          "ASIGNATURA": "FISICA II",
+          "T": 3,
+          "P": 3,
+          "L": 0,
+          "HT/S": 6,
+          "UC": 4,
+          "REQUISITOS": "12014 12031 11025"
+        },
+        {
+          "CODIGO": "12041",
+          "ASIGNATURA": "LABORATORIO DE FISICA II",
+          "T": 0,
+          "P": 0,
+          "L": 3,
+          "HT/S": 3,
+          "UC": 1,
+          "REQUISITOS": "P(12024)"
+        },
+        {
+          "CODIGO": "41514",
+          "ASIGNATURA": "SISTEMAS ELÉCTRICOS I",
+          "T": 3,
+          "P": 2,
+          "L": 0,
+          "HT/S": 5,
+          "UC": 4,
+          "REQUISITOS": "P(12041) P(12024) 34UCA"
+        },
+        {
+          "CODIGO": "41521",
+          "ASIGNATURA": "LABORATORIO DE SISTEMAS ELECTRICOS I",
+          "T": 0,
+          "P": 0,
+          "L": 3,
+          "HT/S": 3,
+          "UC": 1,
+          "REQUISITOS": "P(41514) 34UCA"
+        },
+        {
+          "CODIGO": "46513",
+          "ASIGNATURA": "PROGRAMACIÓN DIGITAL",
+          "T": 2,
+          "P": 3,
+          "L": 0,
+          "HT/S": 5,
+          "UC": 3,
+          "REQUISITOS": "P(11034) 11052"
+        },
+        {
+          "CODIGO": "33103",
+          "ASIGNATURA": "ESTADISTICAS Y PROBABILIDADES",
+          "T": 2,
+          "P": 3,
+          "L": 0,
+          "HT/S": 5,
+          "UC": 3,
+          "REQUISITOS": "11025"
+        }
+      ],
+      "TOTAL_UC": 20
+    },
+    {
+      "SEMESTRE": "IV",
+      "ASIGNATURAS": [
+        {
+          "CODIGO": "11044",
+          "ASIGNATURA": "MATEMATICA IV",
+          "T": 3,
+          "P": 3,
+          "L": 0,
+          "HT/S": 6,
+          "UC": 4,
+          "REQUISITOS": "11034"
+        },
+        {
+          "CODIGO": "53014",
+          "ASIGNATURA": "MECANICA RACIONAL",
+          "T": 3,
+          "P": 3,
+          "L": 0,
+          "HT/S": 6,
+          "UC": 4,
+          "REQUISITOS": "11034 12014 12031"
+        },
+        {
+          "CODIGO": "41534",
+          "ASIGNATURA": "SISTEMAS ELÉCTRICOS II",
+          "T": 3,
+          "P": 2,
+          "L": 0,
+          "HT/S": 5,
+          "UC": 4,
+          "REQUISITOS": "11034 41514 41521 12024"
+        },
+        {
+          "CODIGO": "41541",
+          "ASIGNATURA": "LABORATORIO DE SISTEMAS ELÉCTRICOS II",
+          "T": 0,
+          "P": 0,
+          "L": 3,
+          "HT/S": 3,
+          "UC": 1,
+          "REQUISITOS": "P(41534)"
+        },
+        {
+          "CODIGO": "45514",
+          "ASIGNATURA": "SISTEMAS ELECTRONICOS I",
+          "T": 3,
+          "P": 2,
+          "L": 0,
+          "HT/S": 5,
+          "UC": 4,
+          "REQUISITOS": "41514 41521"
+        },
+        {
+          "CODIGO": "45521",
+          "ASIGNATURA": "LABORATORIO DE SISTEMAS ELECTRÓNICOS I",
+          "T": 0,
+          "P": 0,
+          "L": 3,
+          "HT/S": 3,
+          "UC": 1,
+          "REQUISITOS": "P(45514)"
+        },
+        {
+          "CODIGO": "32012",
+          "ASIGNATURA": "INFORMES INDUSTRIALES",
+          "T": 2,
+          "P": 1,
+          "L": 0,
+          "HT/S": 3,
+          "UC": 2,
+          "REQUISITOS": "57UCA 22022"
+        }
+      ],
+      "TOTAL_UC": 20
+    },
+    {
+      "SEMESTRE": "V",
+      "ASIGNATURAS": [
+        {
+          "CODIGO": "42513",
+          "ASIGNATURA": "SISTEMAS DIGITALES I",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "P(45534) 46513"
+        },
+        {
+          "CODIGO": "42521",
+          "ASIGNATURA": "LABORATORIO DE SISTEMAS DIGITALES I",
+          "T": 0,
+          "P": 0,
+          "L": 3,
+          "HT/S": 3,
+          "UC": 1,
+          "REQUISITOS": "P(42513) 46513"
+        },
+        {
+          "CODIGO": "52243",
+          "ASIGNATURA": "FLUIDOS",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "53014 13021"
+        },
+        {
+          "CODIGO": "43514",
+          "ASIGNATURA": "SISTEMAS DE CONTROL I",
+          "T": 3,
+          "P": 2,
+          "L": 0,
+          "HT/S": 5,
+          "UC": 4,
+          "REQUISITOS": "11044 41534 41541"
+        },
+        {
+          "CODIGO": "41553",
+          "ASIGNATURA": "CONVERTIDORES ELÉCTRICOS",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "11044 41534 41541"
+        },
+        {
+          "CODIGO": "41561",
+          "ASIGNATURA": "LABORATORIO DE CONVERTIDORES ELECTRICOS",
+          "T": 0,
+          "P": 0,
+          "L": 3,
+          "HT/S": 3,
+          "UC": 1,
+          "REQUISITOS": "P(41553)"
+        },
+        {
+          "CODIGO": "45534",
+          "ASIGNATURA": "SISTEMAS ELECTRONIGOS II",
+          "T": 4,
+          "P": 1,
+          "L": 0,
+          "HT/S": 5,
+          "UC": 4,
+          "REQUISITOS": "11044 45514 45521"
+        },
+        {
+          "CODIGO": "45541",
+          "ASIGNATURA": "LABORATORIO DE SISTEMAS ELECTRONICOS II",
+          "T": 0,
+          "P": 0,
+          "L": 3,
+          "HT/S": 3,
+          "UC": 1,
+          "REQUISITOS": "P(45534)"
+        }
+      ],
+      "TOTAL_UC": 20
+    },
+    {
+      "SEMESTRE": "VI",
+      "ASIGNATURAS": [
+        {
+          "CODIGO": "42533",
+          "ASIGNATURA": "SISTEMAS DIGITALES II",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "42513 42521 45534"
+        },
+        {
+          "CODIGO": "42541",
+          "ASIGNATURA": "LABORATORIO DE SISTEMAS DIGITALES II",
+          "T": 0,
+          "P": 0,
+          "L": 3,
+          "HT/S": 3,
+          "UC": 1,
+          "REQUISITOS": "P(42533)"
+        },
+        {
+          "CODIGO": "43523",
+          "ASIGNATURA": "INSTRUMENTACION INDUSTRIAL",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "52243 43514"
+        },
+        {
+          "CODIGO": "43531",
+          "ASIGNATURA": "LABORATORIO DE INSTRUMENTACION INDUSTRIAL",
+          "T": 0,
+          "P": 0,
+          "L": 3,
+          "HT/S": 3,
+          "UC": 1,
+          "REQUISITOS": "P(43523)"
+        },
+        {
+          "CODIGO": "43545",
+          "ASIGNATURA": "MODELAJE Y SIMULACIÓN DIGITAL",
+          "T": 4,
+          "P": 2,
+          "L": 0,
+          "HT/S": 6,
+          "UC": 5,
+          "REQUISITOS": "43514 46513"
+        },
+        {
+          "CODIGO": "45553",
+          "ASIGNATURA": "ELECTRONICA INDUSTRIAL",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "45534 45541 42513 41553 41561"
+        },
+        {
+          "CODIGO": "45561",
+          "ASIGNATURA": "LABORATORIO DE ELECTRONICA INDUSTRIAL",
+          "T": 0,
+          "P": 0,
+          "L": 3,
+          "HT/S": 3,
+          "UC": 1,
+          "REQUISITOS": "P(45553)"
+        },
+        {
+          "CODIGO": "23022",
+          "ASIGNATURA": "METODOLOGIA DE LA INVESTIGACION",
+          "T": 2,
+          "P": 1,
+          "L": 0,
+          "HT/S": 3,
+          "UC": 2,
+          "REQUISITOS": "33103"
+        }
+      ],
+      "TOTAL_UC": 19
+    },
+    {
+      "SEMESTRE": "VII",
+      "ASIGNATURAS": [
+        {
+          "CODIGO": "42553",
+          "ASIGNATURA": "SISTEMAS DIGITALES III",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "42533 42541"
+        },
+        {
+          "CODIGO": "42561",
+          "ASIGNATURA": "LABORATORIO DE SISTEMAS DIGITALES III",
+          "T": 0,
+          "P": 0,
+          "L": 3,
+          "HT/S": 3,
+          "UC": 1,
+          "REQUISITOS": "P(42553)"
+        },
+        {
+          "CODIGO": "46523",
+          "ASIGNATURA": "PROCESAMIENTO DE DATOS",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "96UCA 46513 43545"
+        },
+        {
+          "CODIGO": "43554",
+          "ASIGNATURA": "SISTEMAS DE CONTROL II",
+          "T": 3,
+          "P": 2,
+          "L": 0,
+          "HT/S": 5,
+          "UC": 4,
+          "REQUISITOS": "43523 43531 43545 45534"
+        },
+        {
+          "CODIGO": "43561",
+          "ASIGNATURA": "LABORATORIO DE SISTEMAS DE CONTROL II",
+          "T": 0,
+          "P": 0,
+          "L": 3,
+          "HT/S": 3,
+          "UC": 1,
+          "REQUISITOS": "P(43554)"
+        },
+        {
+          "CODIGO": "44513",
+          "ASIGNATURA": "SISTEMAS DE SEÑALES",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "11044 96UCA"
+        },
+        {
+          "CODIGO": "34052",
+          "ASIGNATURA": "ELEMENTOS DE ECONOMIA",
+          "T": 2,
+          "P": 1,
+          "L": 0,
+          "HT/S": 3,
+          "UC": 2,
+          "REQUISITOS": "100UCA"
+        },
+        {
+          "CODIGO": "21032",
+          "ASIGNATURA": "INGLES III",
+          "T": 2,
+          "P": 2,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 2,
+          "REQUISITOS": "97UCA 21022"
+        },
+        {
+          "CODIGO": "24022",
+          "ASIGNATURA": "PROBLEMATICA DEL DESARROLLO SOCIAL Y ECONOMICO",
+          "T": 2,
+          "P": 0,
+          "L": 0,
+          "HT/S": 2,
+          "UC": 2,
+          "REQUISITOS": "22022 96UCA"
+        }
+      ],
+      "TOTAL_UC": 21
+    },
+    {
+      "SEMESTRE": "VIII",
+      "ASIGNATURAS": [
+        {
+          "CODIGO": "43573",
+          "ASIGNATURA": "SISTEMAS DE CONTROL III",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "43554 43561 42533"
+        },
+        {
+          "CODIGO": "43581",
+          "ASIGNATURA": "LABORATORIO SISTEMAS DE CONTROL III",
+          "T": 0,
+          "P": 0,
+          "L": 3,
+          "HT/S": 3,
+          "UC": 1,
+          "REQUISITOS": "P(43573)"
+        },
+        {
+          "CODIGO": "44023",
+          "ASIGNATURA": "SISTEMAS DE COMUNICACIONES",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "44513"
+        },
+        {
+          "CODIGO": "44031",
+          "ASIGNATURA": "LABORATORIO DE SISTEMAS DE COMUNICACIONES",
+          "T": 0,
+          "P": 0,
+          "L": 3,
+          "HT/S": 3,
+          "UC": 1,
+          "REQUISITOS": "P(44023)"
+        },
+        {
+          "CODIGO": "33113",
+          "ASIGNATURA": "INVESTIGACION DE OPERACIONES",
+          "T": 2,
+          "P": 3,
+          "L": 0,
+          "HT/S": 5,
+          "UC": 3,
+          "REQUISITOS": "33103 34052 43545"
+        },
+        {
+          "CODIGO": "24032",
+          "ASIGNATURA": "PROBLEMÁTICA CONTEMPORÁNEA DE LA CIENCIA Y LA TECNOLOGIA",
+          "T": 2,
+          "P": 0,
+          "L": 0,
+          "HT/S": 2,
+          "UC": 2,
+          "REQUISITOS": "24022"
+        },
+        {
+          "CODIGO": "0000",
+          "ASIGNATURA": "DEPORTES II",
+          "T": 0,
+          "P": 2,
+          "L": 0,
+          "HT/S": 2,
+          "UC": 1,
+          "REQUISITOS": "DEPORTES I"
+        },
+        {
+          "CODIGO": "0000",
+          "ASIGNATURA": "ELECTIVA",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": ""
+        },
+        {
+          "CODIGO": "0000",
+          "ASIGNATURA": "ELECTIVA",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": ""
+        }
+      ],
+      "TOTAL_UC": 20
+    },
+    {
+      "SEMESTRE": "IX",
+      "ASIGNATURAS": [
+        {
+          "CODIGO": "31113",
+          "ASIGNATURA": "PRODUCCION",
+          "T": 2,
+          "P": 2,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "33113"
+        },
+        {
+          "CODIGO": "44043",
+          "ASIGNATURA": "TRANSMISION DE DATOS",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "44023 44031"
+        },
+        {
+          "CODIGO": "43592",
+          "ASIGNATURA": "PROYECTOS INDUSTRIALES",
+          "T": 1,
+          "P": 0,
+          "L": 3,
+          "HT/S": 4,
+          "UC": 2,
+          "REQUISITOS": "42553 43573 44023 45553"
+        },
+        {
+          "CODIGO": "24012",
+          "ASIGNATURA": "ESTUDIO Y COMPRENSION DEL HOMBRE",
+          "T": 2,
+          "P": 0,
+          "L": 0,
+          "HT/S": 2,
+          "UC": 2,
+          "REQUISITOS": "24032"
+        },
+        {
+          "CODIGO": "32152",
+          "ASIGNATURA": "DERECHO PARA INGENIEROS",
+          "T": 2,
+          "P": 0,
+          "L": 0,
+          "HT/S": 2,
+          "UC": 2,
+          "REQUISITOS": "150UCA"
+        },
+        {
+          "CODIGO": "0000",
+          "ASIGNATURA": "ELECTIVA",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": ""
+        },
+        {
+          "CODIGO": "0000",
+          "ASIGNATURA": "ELECTIVA",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": ""
+        },
+        {
+          "CODIGO": "0000",
+          "ASIGNATURA": "ELECTIVA",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": ""
+        }
+      ],
+      "TOTAL_UC": 21
+    },
+    {
+      "SEMESTRE": "X",
+      "ASIGNATURAS": [
+        {
+          "CODIGO": "74130",
+          "ASIGNATURA": "ENTRENAMIENTO INDUSTRIAL DE SISTEMAS",
+          "T": "",
+          "P": "",
+          "L": "",
+          "HT/S": "",
+          "UC": 30,
+          "REQUISITOS": "HABER APROBADO TODAS LAS ASIGNATURAS ANTERIORES"
+        }
+      ],
+      "TOTAL_UC": 30
+    },
+    {
+      "ELECTIVAS": [
+        {
+          "CODIGO": "43113",
+          "ASIGNATURA": "CONTROLES INDUSTRIALES",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "43554 43561"
+        },
+        {
+          "CODIGO": "43121",
+          "ASIGNATURA": "LABORATORIO DE CONTROLES INDUSTRIALES",
+          "T": 0,
+          "P": 0,
+          "L": 3,
+          "HT/S": 3,
+          "UC": 1,
+          "REQUISITOS": "P(43113)"
+        },
+        {
+          "CODIGO": "43623",
+          "ASIGNATURA": "CONTROL OPTIMO",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "43554 43561"
+        },
+        {
+          "CODIGO": "43613",
+          "ASIGNATURA": "CONTROL DE PROCESOS INDUSTRIALES",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "43554 43561"
+        },
+        {
+          "CODIGO": "46533",
+          "ASIGNATURA": "SISTEMAS DE INFORMACIÓN I",
+          "T": 2,
+          "P": 2,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "46523"
+        },
+        {
+          "CODIGO": "46543",
+          "ASIGNATURA": "SISTEMAS DE INFORMACIÓN II",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "46533"
+        },
+        {
+          "CODIGO": "46553",
+          "ASIGNATURA": "TEORIA DE DECISIONES I",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "46513 11044 130UCA 33113"
+        },
+        {
+          "CODIGO": "46563",
+          "ASIGNATURA": "TEORIA DE DECISIONES II",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "46553"
+        },
+        {
+          "CODIGO": "44203",
+          "ASIGNATURA": "TELEFONIA",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "44023 44031"
+        },
+        {
+          "CODIGO": "41594",
+          "ASIGNATURA": "CANALIZACIONES",
+          "T": 3,
+          "P": 2,
+          "L": 0,
+          "HT/S": 5,
+          "UC": 4,
+          "REQUISITOS": "41553 41561"
+        },
+        {
+          "CODIGO": "42573",
+          "ASIGNATURA": "ARQUITECTURA DEL COMPUTADOR",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "42553 42561"
+        },
+        {
+          "CODIGO": "44303",
+          "ASIGNATURA": "FIBRA OPTICA",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "44023 44031"
+        },
+        {
+          "CODIGO": "46573",
+          "ASIGNATURA": "BASE DE DATOS",
+          "T": 3,
+          "P": 1,
+          "L": 0,
+          "HT/S": 4,
+          "UC": 3,
+          "REQUISITOS": "46523"
+        }
+      ]
+    }
+  ]
+}
