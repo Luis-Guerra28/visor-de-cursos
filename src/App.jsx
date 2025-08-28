@@ -73,6 +73,18 @@ function App() {
     }
   };
 
+  const handleCompleteSemester = (subjectCodes) => {
+    setCompletedSubjects(prevCompleted => {
+      const newCompleted = [...prevCompleted];
+      subjectCodes.forEach(code => {
+        if (!newCompleted.includes(code)) {
+          newCompleted.push(code);
+        }
+      });
+      return newCompleted;
+    });
+  };
+
   return (
     <>
       <div className="App">
@@ -82,7 +94,8 @@ function App() {
                 semesters={semesters}
                 availableSubjects={availableSubjects}
                 completedSubjects={completedSubjects}
-                onSubjectClick={handleSubjectClick} // Pass the handler
+                onSubjectClick={handleSubjectClick}
+                onCompleteSemester={handleCompleteSemester} // Pass the new handler
             />
         )}
       </div>

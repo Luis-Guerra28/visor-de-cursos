@@ -11,3 +11,12 @@
   margin-bottom: 16px;
   color: #333;
 }
+
+.semesterTitle {
+  cursor: pointer;
+  transition: color 0.2s ease-in-out;
+}
+
+.semesterTitle:hover {
+  color: #007bff; /* Highlight color on hover */
+}

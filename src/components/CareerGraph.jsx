@@ -2,7 +2,7 @@ import React from 'react';
 import Semester from '/src/components/Semester';
 import styles from './CareerGraph.module.css';
 
-const CareerGraph = ({ semesters, availableSubjects, completedSubjects, onSubjectClick }) => {
+const CareerGraph = ({ semesters, availableSubjects, completedSubjects, onSubjectClick, onCompleteSemester }) => {
 
   return (
     <div className={styles.careerGraphContainer}>
@@ -15,7 +15,8 @@ const CareerGraph = ({ semesters, availableSubjects, completedSubjects, onSubjec
             semesterData={semester}
             availableSubjects={availableSubjects}
             completedSubjects={completedSubjects}
-            onSubjectClick={onSubjectClick} // Pass the handler down
+            onSubjectClick={onSubjectClick}
+            onCompleteSemester={onCompleteSemester} // Pass the handler down
           />
         ))}
       </div>
