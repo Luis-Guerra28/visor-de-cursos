@@ -1,33 +1,58 @@
-/* SubjectCard.module.css */
-
 .subjectCard {
   border: 1px solid #ccc;
+  border-radius: 8px; /* Slightly more rounded corners */
   padding: 10px;
-  margin-bottom: 10px;
-  border-radius: 5px;
-  cursor: pointer;
-  transition: background-color 0.3s ease;
-}
-
-.subjectCard.available {
-  background-color: #e0f7fa; /* Light blue for available */
-  border-color: #00bcd4;
-}
-
-.subjectCard.unavailable {
-  background-color: #ffebee; /* Light red for unavailable */
-  border-color: #f44336;
+  margin: 5px;
+  cursor: not-allowed;
   opacity: 0.7;
+  transition: all 0.2s ease-in-out;
+  font-size: 13px; /* Slightly larger font */
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* Softer shadow for all cards */
 }
 
-.subjectCard h3 {
-  margin-top: 0;
-  margin-bottom: 5px;
-  font-size: 1.2em;
+/* AVAILABLE: Vibrant and clear */
+.available {
+  border: 2px solid #007bff; /* Brighter blue border */
+  background-color: #e6f2ff; /* Very light blue background */
+  color: #004085; /* Dark blue text for contrast */
+  cursor: pointer;
+  opacity: 1;
 }
 
-.subjectCard p {
-  margin: 0;
-  font-size: 0.9em;
-  color: #555;
+.available:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* COMPLETED: Clear and satisfying */
+.completed {
+  background-color: #28a745; /* A pleasant green */
+  color: white;
+  border: 2px solid #218838;
+  opacity: 1;
+  cursor: pointer;
+}
+
+/* LOCKED: Muted and unobtrusive */
+.locked {
+  background-color: #f8f9fa; /* Lighter grey */
+  color: #6c757d; /* Softer grey text */
+  border-color: #dee2e6;
+}
+
+/* Styling for the subject code span */
+.subjectCard span {
+    display: block;
+    font-size: 11px;
+    color: #6c757d; /* Muted color for the code */
+    margin-top: 5px;
+}
+
+.completed span {
+    color: #e9ecef; /* Lighter code color on the dark background */
+}
+
+.available span {
+    color: #0056b3; /* Darker blue for the code */
 }

@@ -33,45 +33,61 @@ const organizeSubjectsBySemester = (pensum) => {
 
   return semestersData;
 }
+
 function App() {
-  // Use useState to store extracted subjects, calculated only once
   const [allSubjects, setAllSubjects] = useState([]);
   const [completedSubjects, setCompletedSubjects] = useState([]);
   const [availableSubjects, setAvailableSubjects] = useState([]);
-
-  // New state to hold subjects organized by semester
   const [semesters, setSemesters] = useState([]);
 
   useEffect(() => {
     const organizedData = organizeSubjectsBySemester(pensumData);
     setSemesters(organizedData);
 
-    // Also flatten for the available subjects logic
     const allSubjectsFlattened = organizedData.flatMap(semester => semester);
     setAllSubjects(allSubjectsFlattened);
     
-  }, []); // Empty dependency array ensures this runs only once on mount
+  }, []);
 
   useEffect(() => {
-    const determinedAvailableSubjects = allSubjects.filter(subject => {
-      // Check if the subject's prerequisites are all included in the completed subjects
-      subject.prerequisites.every(prereqId => completedSubjects.includes(prereqId)) && !completedSubjects.includes(subject.id)
-    });
+    const determinedAvailableSubjects = allSubjects
+      .filter(subject =>
+        subject.prerequisites.every(prereqCode => completedSubjects.includes(prereqCode)) &&
+        !completedSubjects.includes(subject.code)
+      )
+      .map(subject => subject.code);
+
     setAvailableSubjects(determinedAvailableSubjects);
-  }, [completedSubjects, allSubjects, semesters]); // Add semesters to dependency array
+  }, [completedSubjects, allSubjects]);
+
+  const handleSubjectClick = (subjectCode) => {
+    if (completedSubjects.includes(subjectCode)) {
+      // If already completed, remove it (toggle off)
+      setCompletedSubjects(prevCompleted => prevCompleted.filter(code => code !== subjectCode));
+    } else if (availableSubjects.includes(subjectCode)) {
+      // If available and not completed, add it (toggle on)
+      setCompletedSubjects(prevCompleted => [...prevCompleted, subjectCode]);
+    } else {
+      // Not available, do nothing or provide feedback
+      console.log(`Cannot select ${subjectCode}. Prerequisites not met.`);
+    }
+  };
 
   return (
     <>
       <div className="App">
         <h1>Career Progress</h1>
-        {semesters.length > 0 && <CareerGraph semesters={semesters} availableSubjects={availableSubjects} completedSubjects={completedSubjects} setCompletedSubjects={setCompletedSubjects} />}
-
-        {/* Optional: Display lists for debugging */}
-        {/* <p>Completed Subjects: {completedSubjects.join(', ')}</p>
-        <p>Available Subjects: {availableSubjects.map(subject => subject.id).join(', ')}</p> */}
+        {semesters.length > 0 && (
+            <CareerGraph
+                semesters={semesters}
+                availableSubjects={availableSubjects}
+                completedSubjects={completedSubjects}
+                onSubjectClick={handleSubjectClick} // Pass the handler
+            />
+        )}
       </div>
     </>
   )
 }
 
-export default App
+export default App;
