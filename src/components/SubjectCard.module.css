@@ -1,21 +1,52 @@
 .subjectCard {
   border: 1px solid #ccc;
-  border-radius: 8px; /* Slightly more rounded corners */
+  border-radius: 8px;
   padding: 10px;
   margin: 5px;
   cursor: not-allowed;
   opacity: 0.7;
   transition: all 0.2s ease-in-out;
-  font-size: 13px; /* Slightly larger font */
+  font-size: 13px;
   text-align: center;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* Softer shadow for all cards */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 80px;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 11px;
+}
+
+.credits {
+  font-weight: bold;
+  color: #555;
+}
+
+.code {
+  color: #888;
+}
+
+.subjectName {
+  font-weight: 500;
+  font-size: 14px;
+  text-align: center;
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 /* AVAILABLE: Vibrant and clear */
 .available {
-  border: 2px solid #007bff; /* Brighter blue border */
-  background-color: #e6f2ff; /* Very light blue background */
-  color: #004085; /* Dark blue text for contrast */
+  border: 2px solid #007bff;
+  background-color: #e6f2ff;
+  color: #004085;
   cursor: pointer;
   opacity: 1;
 }
@@ -27,32 +58,34 @@
 
 /* COMPLETED: Clear and satisfying */
 .completed {
-  background-color: #28a745; /* A pleasant green */
+  background-color: #28a745;
   color: white;
   border: 2px solid #218838;
   opacity: 1;
   cursor: pointer;
 }
 
+.completed .credits,
+.completed .code {
+  color: #e9ecef;
+}
+
 /* LOCKED: Muted and unobtrusive */
 .locked {
-  background-color: #f8f9fa; /* Lighter grey */
-  color: #6c757d; /* Softer grey text */
+  background-color: #f8f9fa;
+  color: #6c757d;
   border-color: #dee2e6;
 }
 
 /* Styling for the subject code span */
 .subjectCard span {
     display: block;
-    font-size: 11px;
-    color: #6c757d; /* Muted color for the code */
-    margin-top: 5px;
 }
 
-.completed span {
-    color: #e9ecef; /* Lighter code color on the dark background */
+.available .credits {
+    color: #0056b3;
 }
 
-.available span {
-    color: #0056b3; /* Darker blue for the code */
+.available .code {
+    color: #0056b3;
 }

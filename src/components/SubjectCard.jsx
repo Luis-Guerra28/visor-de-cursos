@@ -13,20 +13,39 @@ const SubjectCard = ({ subject, availableSubjects, completedSubjects, onSubjectC
   }
 
   const handleClick = () => {
-    // Only allow clicking if the subject is available or already completed
     if (isAvailable || isCompleted) {
       onSubjectClick(subject.code);
     }
+  };
+
+  const PrerequisiteInfo = () => {
+    const { codes, text, creditsRequired } = subject.prerequisites;
+    const parts = [];
+
+    if (codes.length > 0) {
+      parts.push(`Materias: ${codes.join(', ')}`);
+    }
+    if (creditsRequired > 0) {
+      parts.push(`Créditos: ${creditsRequired} UCA`);
+    }
+    if (text) {
+      parts.push(text);
+    }
+
+    return parts.length > 0 ? parts.join(' | ') : 'Sin prerrequisitos';
   };
 
   return (
     <div
       className={`${styles.subjectCard} ${statusClass}`}
       onClick={handleClick}
-      title={subject.prerequisites.length > 0 ? `Prerequisites: ${subject.prerequisites.join(', ')}` : 'No prerequisites'}
+      title={PrerequisiteInfo()}
     >
-      <p>{subject.subject}</p>
-      <span>{subject.code}</span>
+      <div className={styles.cardHeader}>
+        <span className={styles.credits}>{subject.uc} UC</span>
+        <span className={styles.code}>{subject.code}</span>
+      </div>
+      <p className={styles.subjectName}>{subject.subject}</p>
     </div>
   );
 };
